@@ -9,7 +9,7 @@ Place this plugin and its [[Prerequisits]] into the minecraft server plugin fold
 
 ## Next steps
 Goto your favorite custom head library and select a head you want. Get the URL for this head (it must start with "https://textures.minecraft.net/texture").
-Then edit the config.yml file according to the HeliumBalloon Syntax rules to create your own template and pet. Keep the following steps in mind:
+Then edit the config.yml file according to the HeliumBalloon Syntax rules to create your own template and pet. Keep the following limitations in mind:
 
 * In the Template the Element must be named as "head".
 * The "head" can contain only one parameter: the "URL".
@@ -18,7 +18,7 @@ Then edit the config.yml file according to the HeliumBalloon Syntax rules to cre
 * In the pets and walls configuration you must set the "behavior" to "head". You cannot use custom heads with the default behavior.
 
 ## Example
-The following configuration creates a template having rubics cube as custom head. Then this template is used to create a pet called "demohead".
+The following configuration creates a template having a rubics cube as custom head. Then this template is used to create a pet called "demohead".
 
     templates:
         demohead:
