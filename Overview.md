@@ -17,8 +17,15 @@ Then edit the config.yml file according to the HeliumBalloon Syntax rules to cre
 * Templates having a custom head can only be used as "pets" and "walls", not as "rotators".
 * In the pets and walls configuration you must set the "behavior" to "head". You cannot use custom heads with the default behavior.
 
-## 
+## Example
+The following configuration creates a template having rubics cube as custom head. Then this template is used to create a pet called "demohead".
 
+    templates:
+        demohead:
+            head:
+               url: "http://textures.minecraft.net/texture/5d86e7bd28c146f71514c782cac055860d1f372b4a9be3fe65cfe1104733ba"
 
-## Integration in LuckPerms autoop
-For example the player sometimes wants to edit a command block, and for this he needs OP status. Then the "blessing" could be a LuckPerms group containing the "luckperms.autoop" permission which gives the player OP. (For this, "auto-op" must be set to TRUE in LuckPerms configuration).
+    pets:
+        demohead:
+            behavior: head
+            templates: demohead
