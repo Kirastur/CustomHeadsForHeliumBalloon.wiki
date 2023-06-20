@@ -4,5 +4,6 @@
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
+* [[URL]]
 * [[API]]
 * [[Final Remarks]]
