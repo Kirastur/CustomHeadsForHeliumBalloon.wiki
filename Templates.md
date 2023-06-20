@@ -4,7 +4,7 @@ Currently you cannot combine a custom head with other Elements like blocks or an
 ### url
 _Mandantory_
 
-Define the URL where the image for the custom head should be taken from. Please read [[URL]] how to get an URL and which format the URL must have.
+Define the URL where the image for the custom head should be taken from. Please read the [[URL]] chapter how to get an URL and which format the URL must have.
 
 ### x, y and z
 _Default:_
@@ -21,4 +21,12 @@ _Default: empty_
 A string usable for 3rd party extensions. Pleas see the HeliumBalloon API for more information.
 
 # Example
-The following template defines a rubics cube taken from 
+The following template defines a rubics cube taken from https://minecraft-heads.com/custom-heads/decoration/754-scrambled-rubik-s-cube
+
+    templates:
+        demohead:
+            head:
+               url: "http://textures.minecraft.net/texture/5d86e7bd28c146f71514c782cac055860d1f372b4a9be3fe65cfe1104733ba"
+
+**Important:** Templates are only local to the config section they are defined in. If you define a template in the HeliumBalloon _config.yml_ you cannot use this template for a pet defined in CustomHeadsForHeliumBalloon _config.yml_.
+
