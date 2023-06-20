@@ -22,7 +22,8 @@ All other options are the same as for normal pets.
 
 1. You cannot mix custom heads and "classic" elements in a single template
 1. Templates are local to a section. So the Template and the Pet must be declared in the same section.
-2. The Behavior must be set to "head".
-3. Al other options for Pets are valid (icon, description) and they participiate in GUI like other pets.
+1. The Behavior must be set to "head".
+1. Custom Heads can't oscillate (e.g. swing up and down)
+1. All other options for Pets are valid (icon, description) and they participiate in GUI like other pets.
 
 
