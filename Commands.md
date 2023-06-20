@@ -1,0 +1,1 @@
+This plugin dosn't implement any commands. Instead it's fully controlled by HeliumBalloon. Use `/balloon reload` to reload the configuration.
