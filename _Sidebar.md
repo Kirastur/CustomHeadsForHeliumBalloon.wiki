@@ -4,6 +4,7 @@
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
+> * [[Templates]]
 * [[URL]]
 * [[API]]
 * [[Final Remarks]]
