@@ -12,7 +12,7 @@ Sometimes the library offers you only a large String, e.g. as taken from the lin
 
 `eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQ4NmU3YmQyOGMxNDZmNzE1MTRjNzgyY2FjMDU1ODYwZDFmMzcyYjRhOWJlM2ZlNjVjZmUxMTA0NzMzYmEifX19`
 
-This is the same URL, but Base54 encoded. You need an Online decoder like https://www.base64decode.org/
+This is the same URL, but Base64 encoded. You need an Online decoder like https://www.base64decode.org/
 
 Enter your large String inthe input box there and press "DECODE". Copy the URL from the output box and place it into your _config.yml_.
 
