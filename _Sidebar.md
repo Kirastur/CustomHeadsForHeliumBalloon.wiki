@@ -6,6 +6,7 @@
 * [[Configuration]]
 > * [[Templates]]
 > * [[Pets]]
+> * [[Walls]]
 * [[URL]]
 * [[API]]
 * [[Final Remarks]]
