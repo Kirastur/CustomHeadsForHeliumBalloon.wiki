@@ -3,6 +3,8 @@ You use a "pet" if you want the custom heat to follow a player. Please read the 
 
 If you want to use a template containing a custom head, you **MUST** set the behavior to `head`.The behavior defines the movement of a balloon, and custom heads need a different algorithm than falling blocks and entities.
 
+**Limitations:** A custom head can't oscillate. 
+
 All other options are the same as for normal pets.
 
 # Example
