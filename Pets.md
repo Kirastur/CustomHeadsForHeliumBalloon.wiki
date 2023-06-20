@@ -1,5 +1,5 @@
 # Overview
-You use a "pet" uf you want the custom heat to follow a player. Please read the HeliumBalloon Wiki at https://github.com/Kirastur/HeliumBalloon/wiki/pets for a general information about pets.
+You use a "pet" if you want the custom heat to follow a player. Please read the HeliumBalloon Wiki at https://github.com/Kirastur/HeliumBalloon/wiki/pets for a general information about pets.
 
 If you want to use a template containing a custom head, you **MUST** set the behavior to `head`.The behavior defines the movement of a balloon, and custom heads need a different algorithm than falling blocks and entities.
 
