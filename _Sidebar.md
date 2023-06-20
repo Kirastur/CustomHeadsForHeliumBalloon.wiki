@@ -5,6 +5,7 @@
 * [[Permissions]]
 * [[Configuration]]
 > * [[Templates]]
+> * [[Pets]]
 * [[URL]]
 * [[API]]
 * [[Final Remarks]]
