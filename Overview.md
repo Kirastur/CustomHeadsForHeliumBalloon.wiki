@@ -5,7 +5,7 @@ The original HeliumBalloon plugin was created on the premise that only the plain
 HeliumBalloon allows you to build a "pet", and let the pet follows the player. A pet can be a set of blocks, a Living Entity (e.g. a cat), or some specials like minecart or armorstands. Now you can construct you pet using custom heads.
 
 ## Usage example
-Place this plugin and its [[Prerequisits]] into the minecraft server plugin folder and start the server. Log into the server with a player having OP permissions. As player enter the command `/balloon assign demohead`. You will see a rubics cube as your new pet.
+Place this plugin and its [[Prerequisits]] into the minecraft server plugin folder and start the server. Log into the server with a player having OP permissions. As player enter the command `/balloon assign demohead`. You will see a rubik's cube as your new pet.
 
 ## Next steps
 Goto your favorite custom head library and select a head you want. Get the URL for this head (it must start with "https://textures.minecraft.net/texture").
