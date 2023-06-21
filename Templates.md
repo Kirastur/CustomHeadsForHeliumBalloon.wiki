@@ -21,7 +21,7 @@ _Default: empty_
 A string usable for 3rd party extensions. Pleas see the HeliumBalloon API for more information.
 
 # Example
-The following template defines a rubics cube taken from https://minecraft-heads.com/custom-heads/decoration/754-scrambled-rubik-s-cube
+The following template defines a rubik's cube taken from https://minecraft-heads.com/custom-heads/decoration/754-scrambled-rubik-s-cube
 
     templates:
         demohead:
