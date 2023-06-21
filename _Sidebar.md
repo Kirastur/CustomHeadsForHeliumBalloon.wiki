@@ -1,6 +1,6 @@
 [[Home]]
 * [[Overview]]
-* [[Plugin Prerequisits]]
+* [[Prerequisits]]
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
