@@ -1,4 +1,4 @@
-A primary devlopment target is not to modify the map. So we don't want to place a _player skull_ into the world and move this block around. And a _Falling Block_ doesn't have a _BlockState_, so you cannot change the default head to a custom head. So there is no simple way to achieve this.
+A primary devlopment target is not to modify the map. So we don't want to place a _player skull_ into the world and move this block around. And a _Falling Block_ doesn't have a _BlockState_, so you cannot change the default head to a custom head. So there is no simple way to achieve this goal.
 
 We found the following solution:
 1. Create a Falling Block
