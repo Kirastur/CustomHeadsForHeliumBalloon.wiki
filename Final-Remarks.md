@@ -16,7 +16,7 @@ This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org
 For support please contact us at discord https://discord.gg/MBJjqUHQHR
 
 ## Homepage
-Comming soon
+https://www.spigotmc.org/resources/custom-heads-for-heliumballoon.110665/
 
 ## What next?
 * Cusom Head should have an orientation (rotation as EulerAngle)
